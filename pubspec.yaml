@@ -1,0 +1,74 @@
+name: swarga_dewata
+description: Aplikasi wisata daerah Bali - Swarga Dewata
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  google_fonts: ^6.1.0
+  shared_preferences: ^2.2.2
+  provider: ^6.1.1
+  go_router: ^12.1.3
+  url_launcher: ^6.2.2
+  smooth_page_indicator: ^1.1.0
+  flutter_animate: ^4.3.0
+  cached_network_image: ^3.3.1
+  lottie: ^3.0.0
+  fl_chart: ^0.66.0
+  flutter_svg: ^2.0.9
+  shimmer: ^3.0.0
+  page_transition: ^2.1.0
+  gap: ^3.0.1
+  iconsax: ^0.0.8
+  confetti: ^0.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/icons/logomdi.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/destinations/tanah_lot/
+    - assets/images/destinations/kuta_beach/
+    - assets/images/destinations/tegalalang/
+    - assets/images/destinations/monkey_forest/
+    - assets/images/destinations/besakih/
+    - assets/images/destinations/nusa_penida/
+    - assets/images/destinations/penglipuran/
+    - assets/images/destinations/ubud/
+    - assets/images/destinations/ayung/
+    - assets/images/destinations/batur/
+    - assets/images/icons/
+    - assets/fonts/
+
+  fonts:
+    - family: Cinzel
+      fonts:
+        - asset: assets/fonts/Cinzel-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Cinzel-Bold.ttf
+          weight: 700
+
+    - family: Lora
+      fonts:
+        - asset: assets/fonts/Lora-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Lora-Italic.ttf
+          style: italic
+        - asset: assets/fonts/Lora-Bold.ttf
+          weight: 700
