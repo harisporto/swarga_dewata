@@ -75,7 +75,8 @@ class _DestinationDetailScreenState extends State<DestinationDetailScreen>
         child: CircleAvatar(
           backgroundColor: Colors.black38,
           child: IconButton(
-            icon: const Icon(Icons.arrow_back_ios, color: Colors.white, size: 18),
+            icon:
+                const Icon(Icons.arrow_back_ios, color: Colors.white, size: 18),
             onPressed: () => Navigator.pop(context),
           ),
         ),
@@ -104,8 +105,8 @@ class _DestinationDetailScreenState extends State<DestinationDetailScreen>
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Container(
-                    padding: const EdgeInsets.symmetric(
-                        horizontal: 10, vertical: 4),
+                    padding:
+                        const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
                     decoration: BoxDecoration(
                       color: AppColors.secondary,
                       borderRadius: BorderRadius.circular(20),
@@ -476,10 +477,8 @@ class _DestinationDetailScreenState extends State<DestinationDetailScreen>
   }
 
   Widget _buildTipsTab(DestinationModel dest) {
-    final tips = dest.tips
-        .split('.')
-        .where((t) => t.trim().isNotEmpty)
-        .toList();
+    final tips =
+        dest.tips.split('.').where((t) => t.trim().isNotEmpty).toList();
 
     return SingleChildScrollView(
       padding: const EdgeInsets.all(16),
@@ -594,7 +593,8 @@ class _DestinationDetailScreenState extends State<DestinationDetailScreen>
                   decoration: BoxDecoration(
                     borderRadius: BorderRadius.circular(10),
                     border: Border.all(
-                      color: isSelected ? AppColors.primary : Colors.transparent,
+                      color:
+                          isSelected ? AppColors.primary : Colors.transparent,
                       width: 2.5,
                     ),
                   ),
